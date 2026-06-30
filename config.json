@@ -1,0 +1,53 @@
+{
+  "enabled": true,
+  "auto_review_after_import": true,
+  "show_home_import_button": true,
+  "post_import_review_delay_ms": 350,
+  "recent_import_minutes": 30,
+  "max_snapshot_note_ids": 100000,
+  "max_candidates_per_new_note": 8,
+  "match_across_note_types": false,
+  "compare_with_import_batch": false,
+  "default_action": "keep_both",
+  "add_audit_tags": true,
+  "audit_tag_prefix": "merge_mate",
+  "write_audit_log": false,
+  "protected_fields": [],
+  "normalization": {
+    "strip_html": true,
+    "strip_sound_refs": true,
+    "case_fold": true,
+    "trim": true,
+    "collapse_whitespace": true,
+    "strip_punctuation": false,
+    "strip_accents": false
+  },
+  "field_name_hints": {
+    "source": ["front", "word", "term", "expression", "vocab", "vocabulary", "sentence"],
+    "meaning": ["back", "meaning", "translation", "definition", "gloss", "answer"],
+    "reading": ["reading", "pronunciation", "kana", "pinyin", "romaji", "ipa"],
+    "extra": ["example", "sentence", "hint"]
+  },
+  "note_type_settings": {
+    "_default": {
+      "source_fields": [],
+      "meaning_fields": [],
+      "reading_fields": [],
+      "extra_match_fields": [],
+      "protected_fields": [],
+      "excluded_merge_fields": []
+    }
+  },
+  "matching": {
+    "exact_source": true,
+    "exact_meaning": true,
+    "exact_source_and_meaning": true,
+    "exact_reading": false,
+    "exact_extra": false,
+    "fuzzy_enabled": false,
+    "fuzzy_threshold": 0.92,
+    "fuzzy_max_existing_values": 5000,
+    "synonym_enabled": false
+  },
+  "synonyms": {}
+}
