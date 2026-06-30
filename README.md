@@ -218,3 +218,4 @@ For most users, start with the defaults:
 - Fuzzy matching can be noisy for short vocabulary words.
 - Synonym matching only uses synonym lists you provide.
 - Full collection replacement imports are not the main target of this add-on.
+"# Anki-Merge-Mate" 
